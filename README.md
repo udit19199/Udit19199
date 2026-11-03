@@ -1,6 +1,6 @@
 ### Udit Agarwal
 
-Software engineer building AI agents and RAG systems. Open to remote AI roles.
+Software engineer. Doing research with HPE. Previously at Better.
 
 - **Research:** student research contributor in the JECRC University and HPE collaboration. Built core parts of [RecRAG](https://github.com/Udit19199/RecRAG), which benchmarks dense RAG, RAPTOR, HippoRAG2, and GraphRAG.
 - **Before:** associate software engineer at [Better](https://btr.group/) (Jul to Oct 2026), working on [Operate](https://operatex.dev), a self-hosted SRE agent.
